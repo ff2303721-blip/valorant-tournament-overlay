@@ -1,0 +1,221 @@
+{
+    "tournamentName":  "NDL INAUGURAL VALORANT TOURNAMENT",
+    "tickerText":  "STAGE 1 PLAY-IN (DEC 5-6) • X-GODS vs VVA • RUTHLESS BLOODHOUND vs LANG LANG • VEYRON vs SIR SQUAD • MEXICANS vs VAZHA",
+    "sponsorName":  "NDL ESPORTS • SRB STUDIOS",
+    "bannerText":  "NDL INAUGURAL VALORANT TOURNAMENT",
+    "matches":  [
+                    {
+                        "id":  "ndl_pi_1",
+                        "bestOf":  3,
+                        "team2":  {
+                                      "color":  "#94a3b8",
+                                      "name":  "VVA",
+                                      "id":  "ndl_team_17",
+                                      "tag":  "VVA",
+                                      "logo":  "https://valorant.ndlesports.in/img?src=%2Fmedia%2F5cf879be-57f6-4fd8-92d9-59f8e1b4af1e\u0026w=256"
+                                  },
+                        "roundName":  "Play-in · Match 1",
+                        "team1":  {
+                                      "color":  "#3b82f6",
+                                      "name":  "X-GODS",
+                                      "id":  "ndl_team_13",
+                                      "tag":  "GOD",
+                                      "logo":  "https://valorant.ndlesports.in/img?src=%2Fmedia%2Fab2848cd-ce1b-48de-a932-bf5e7ae7d5a7\u0026w=256"
+                                  },
+                        "station":  "Main Arena Stage",
+                        "matchCode":  "PI-M1",
+                        "scheduledTime":  "Dec 5 · Play-In 1",
+                        "status":  "scheduled",
+                        "stage":  "Play-In"
+                    },
+                    {
+                        "id":  "ndl_pi_2",
+                        "bestOf":  3,
+                        "team2":  {
+                                      "color":  "#e11d48",
+                                      "name":  "LANG LANG",
+                                      "id":  "ndl_team_18",
+                                      "tag":  "LL",
+                                      "logo":  "https://valorant.ndlesports.in/img?src=%2Fmedia%2F2cf26985-47bc-46b3-b4d5-4bd271c5e034\u0026w=256"
+                                  },
+                        "roundName":  "Play-in · Match 2",
+                        "team1":  {
+                                      "color":  "#dc2626",
+                                      "name":  "RUTHLESS BLOODHOUND",
+                                      "id":  "ndl_team_14",
+                                      "tag":  "RB7",
+                                      "logo":  "https://valorant.ndlesports.in/img?src=%2Fmedia%2F42020052-8885-4008-af59-a6942e682720\u0026w=256"
+                                  },
+                        "station":  "Main Arena Stage",
+                        "matchCode":  "PI-M2",
+                        "scheduledTime":  "Dec 5 · Play-In 2",
+                        "status":  "scheduled",
+                        "stage":  "Play-In"
+                    },
+                    {
+                        "id":  "ndl_pi_3",
+                        "bestOf":  3,
+                        "team2":  {
+                                      "color":  "#cbd5e1",
+                                      "name":  "SIR SQUAD",
+                                      "id":  "ndl_team_19",
+                                      "tag":  "SIR",
+                                      "logo":  "https://valorant.ndlesports.in/img?src=%2Fmedia%2Fc053d0dc-a6ae-41ee-b944-b3960e0d92f5\u0026w=256"
+                                  },
+                        "roundName":  "Play-in · Match 3",
+                        "team1":  {
+                                      "color":  "#10b981",
+                                      "name":  "VEYRON",
+                                      "id":  "ndl_team_15",
+                                      "tag":  "VRN",
+                                      "logo":  "https://valorant.ndlesports.in/img?src=%2Fmedia%2F3b25186b-f6e2-4373-91e3-ba83ef5e6c08\u0026w=256"
+                                  },
+                        "station":  "Main Arena Stage",
+                        "matchCode":  "PI-M3",
+                        "scheduledTime":  "Dec 6 · Play-In 3",
+                        "status":  "scheduled",
+                        "stage":  "Play-In"
+                    },
+                    {
+                        "id":  "ndl_pi_4",
+                        "bestOf":  3,
+                        "team2":  {
+                                      "color":  "#facc15",
+                                      "name":  "VAZHA",
+                                      "id":  "ndl_team_20",
+                                      "tag":  "RNG",
+                                      "logo":  "https://valorant.ndlesports.in/img?src=%2Fmedia%2F142d0a18-3e66-4743-bd92-e4993dff266a\u0026w=256"
+                                  },
+                        "roundName":  "Play-in · Match 4",
+                        "team1":  {
+                                      "color":  "#f97316",
+                                      "name":  "MEXICANS",
+                                      "id":  "ndl_team_16",
+                                      "tag":  "MX",
+                                      "logo":  "https://valorant.ndlesports.in/img?src=%2Fmedia%2F66aba1b4-2e17-46f0-98b4-dc45391aa08e\u0026w=256"
+                                  },
+                        "station":  "Main Arena Stage",
+                        "matchCode":  "PI-M4",
+                        "scheduledTime":  "Dec 6 · Play-In 4",
+                        "status":  "scheduled",
+                        "stage":  "Play-In"
+                    },
+                    {
+                        "id":  "ndl_sw_r1_1",
+                        "bestOf":  3,
+                        "team2":  {
+                                      "color":  "#6366f1",
+                                      "name":  "Vortex",
+                                      "id":  "ndl_team_11",
+                                      "tag":  "VRT",
+                                      "logo":  "https://valorant.ndlesports.in/img?src=%2Fmedia%2F62e95e32-d85a-40da-9735-22394bfe5bb2\u0026w=256"
+                                  },
+                        "roundName":  "Swiss Round 1 (0-0)",
+                        "team1":  {
+                                      "color":  "#a855f7",
+                                      "name":  "ZENDIUS",
+                                      "id":  "ndl_team_5",
+                                      "tag":  "ZEN",
+                                      "logo":  "https://valorant.ndlesports.in/img?src=%2Fmedia%2F7cb6dbd8-d2a0-436e-9f24-c85e9a203722\u0026w=256"
+                                  },
+                        "station":  "Main Arena Stage",
+                        "matchCode":  "SW-R1-1",
+                        "scheduledTime":  "Dec 12 · Swiss R1",
+                        "status":  "scheduled",
+                        "stage":  "Swiss Stage"
+                    },
+                    {
+                        "id":  "ndl_sw_r1_2",
+                        "bestOf":  3,
+                        "team2":  {
+                                      "color":  "#06b6d4",
+                                      "name":  "High Table Gaming",
+                                      "id":  "ndl_team_12",
+                                      "tag":  "HTG",
+                                      "logo":  "https://valorant.ndlesports.in/img?src=%2Fmedia%2F7d26d426-e133-4401-be9b-e33cf241790b\u0026w=256"
+                                  },
+                        "roundName":  "Swiss Round 1 (0-0)",
+                        "team1":  {
+                                      "color":  "#f59e0b",
+                                      "name":  "SNS Legacy",
+                                      "id":  "ndl_team_6",
+                                      "tag":  "SNS",
+                                      "logo":  "https://valorant.ndlesports.in/img?src=%2Fmedia%2F06bf06db-258c-4b1d-839b-4600373b9766\u0026w=256"
+                                  },
+                        "station":  "Main Arena Stage",
+                        "matchCode":  "SW-R1-2",
+                        "scheduledTime":  "Dec 12 · Swiss R1",
+                        "status":  "scheduled",
+                        "stage":  "Swiss Stage"
+                    },
+                    {
+                        "id":  "ndl_sw_r1_3",
+                        "bestOf":  3,
+                        "roundName":  "Swiss Round 1 (0-0)",
+                        "team1":  {
+                                      "color":  "#eab308",
+                                      "name":  "NAADAN LEGACY",
+                                      "id":  "ndl_team_7",
+                                      "tag":  "NDL",
+                                      "logo":  "https://valorant.ndlesports.in/img?src=%2Fmedia%2F6b76f633-8df6-4bd4-9b2f-cd6b34f6208c\u0026w=256"
+                                  },
+                        "station":  "Main Arena Stage",
+                        "matchCode":  "SW-R1-3",
+                        "scheduledTime":  "Dec 13 · Swiss R1",
+                        "status":  "scheduled",
+                        "stage":  "Swiss Stage"
+                    },
+                    {
+                        "id":  "ndl_sw_r1_4",
+                        "bestOf":  3,
+                        "roundName":  "Swiss Round 1 (0-0)",
+                        "team1":  {
+                                      "color":  "#8b5cf6",
+                                      "name":  "Zodiac 30",
+                                      "id":  "ndl_team_8",
+                                      "tag":  "Z30",
+                                      "logo":  "https://valorant.ndlesports.in/img?src=%2Fmedia%2F107a371a-4d4e-464e-9c1a-6b14d18a0c8a\u0026w=256"
+                                  },
+                        "station":  "Main Arena Stage",
+                        "matchCode":  "SW-R1-4",
+                        "scheduledTime":  "Dec 13 · Swiss R1",
+                        "status":  "scheduled",
+                        "stage":  "Swiss Stage"
+                    },
+                    {
+                        "id":  "ndl_sw_r1_5",
+                        "bestOf":  3,
+                        "roundName":  "Swiss Round 1 (0-0)",
+                        "team1":  {
+                                      "color":  "#ec4899",
+                                      "name":  "MGX ENIGMA",
+                                      "id":  "ndl_team_9",
+                                      "tag":  "EGM",
+                                      "logo":  "https://valorant.ndlesports.in/img?src=%2Fmedia%2F837acd37-b843-4ef0-b1a1-a452e8aaa438\u0026w=256"
+                                  },
+                        "station":  "Main Arena Stage",
+                        "matchCode":  "SW-R1-5",
+                        "scheduledTime":  "Dec 14 · Swiss R1",
+                        "status":  "scheduled",
+                        "stage":  "Swiss Stage"
+                    },
+                    {
+                        "id":  "ndl_sw_r1_6",
+                        "bestOf":  3,
+                        "roundName":  "Swiss Round 1 (0-0)",
+                        "team1":  {
+                                      "color":  "#ef4444",
+                                      "name":  "REDLINE CARTELZ",
+                                      "id":  "ndl_team_10",
+                                      "tag":  "RLX",
+                                      "logo":  "https://valorant.ndlesports.in/img?src=%2Fmedia%2F6896c564-84bc-4bfb-9e6b-b09267d34e57\u0026w=256"
+                                  },
+                        "station":  "Main Arena Stage",
+                        "matchCode":  "SW-R1-6",
+                        "scheduledTime":  "Dec 14 · Swiss R1",
+                        "status":  "scheduled",
+                        "stage":  "Swiss Stage"
+                    }
+                ],
+    "activeMatchId":  "ndl_pi_1"
+}
